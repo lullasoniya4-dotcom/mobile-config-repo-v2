@@ -1,1 +1,1 @@
-{ "API_URL": "http://placeholder.com", "TIMEOUT": 5000 }
+{ "API_URL": "https://api.myapp.com", "TIMEOUT": 3000 }
